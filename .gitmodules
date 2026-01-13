@@ -1,0 +1,6 @@
+[submodule "apps/frontend"]
+	path = apps/frontend
+	url = https://github.com/SymulKabir/somachartv-next.js.git
+[submodule "apps/backend"]
+	path = apps/backend
+	url = https://github.com/SymulKabir/somachartv-express.js.git
